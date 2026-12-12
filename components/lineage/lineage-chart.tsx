@@ -130,6 +130,7 @@ export function LineageChart({
             return (
               <g
                 key={node.id}
+                data-node={node.id}
                 role={canClick ? "button" : undefined}
                 tabIndex={canClick ? 0 : undefined}
                 aria-label={canClick ? lines.join(" ") : undefined}

@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { AnswerForm, type AnswerMode } from "@/components/lineage/answer-form";
 import { LineageChart, type NodeTone } from "@/components/lineage/lineage-chart";
@@ -65,7 +65,7 @@ function Picture({ image }: { image: NonNullable<LineageReference["image"]> }) {
   if (missing) return null;
 
   return (
-    <figure className="w-40 shrink-0">
+    <figure className="w-28 shrink-0 sm:w-40">
       <Image
         src={image.src}
         alt={image.caption}
@@ -74,7 +74,7 @@ function Picture({ image }: { image: NonNullable<LineageReference["image"]> }) {
         unoptimized
         referrerPolicy="no-referrer"
         onError={() => setMissing(true)}
-        className="h-48 w-40 rounded-xl bg-white object-contain"
+        className="h-36 w-28 rounded-xl bg-white object-contain sm:h-48 sm:w-40"
       />
       <figcaption className="mt-1 text-xs text-slate-400">
         {image.caption}
@@ -102,6 +102,20 @@ export function Explore({
 }) {
   const [selected, setSelected] = useState<string | null>(null);
   const [wholeLine, setWholeLine] = useState(false);
+  const panel = useRef<HTMLDivElement>(null);
+
+  // On a phone the details cover the bottom of the screen. If that would hide
+  // what was just tapped, scroll it into view above them.
+  useEffect(() => {
+    if (!selected || !window.matchMedia?.("(max-width: 639px)").matches) return;
+    const tapped = document.querySelector(`[data-node="${selected}"]`);
+    if (!tapped || !panel.current) return;
+    const hidden =
+      tapped.getBoundingClientRect().bottom -
+      panel.current.getBoundingClientRect().top +
+      12;
+    if (hidden > 0) window.scrollBy({ top: hidden, behavior: "smooth" });
+  }, [selected]);
 
   const node = chart.nodes.find((entry) => entry.id === selected);
   const isPerson = node?.kind === "person";
@@ -161,13 +175,20 @@ export function Explore({
   return (
     <div className="flex flex-col gap-4">
       <div
+        ref={panel}
         aria-live="polite"
-        className="rounded-2xl border border-white/5 bg-white/5 p-4 text-sm text-slate-200"
+        // Pinned to the bottom of a phone screen, so the name and picture stay
+        // in sight wherever in the chart you tap. In place on wider screens.
+        className={`border-white/5 p-4 text-sm text-slate-200 sm:static sm:max-h-none sm:rounded-2xl sm:border sm:bg-white/5 sm:shadow-none ${
+          node
+            ? "fixed inset-x-0 bottom-0 z-30 max-h-[50vh] overflow-y-auto rounded-t-2xl border-t bg-slate-900 shadow-2xl shadow-black"
+            : "rounded-2xl border bg-white/5"
+        }`}
       >
         {!node && <p>Tap a name or a style to see how it connects.</p>}
         {node && (
-          <div className="flex flex-col-reverse gap-4 sm:flex-row sm:justify-between">
-            <div>
+          <div className="flex justify-between gap-3">
+            <div className="min-w-0">
             <p className="text-lg font-semibold text-white">{node.name}</p>
             {isPerson ? (
               <dl className="mt-2 space-y-1">
@@ -246,6 +267,8 @@ export function Explore({
         highlighted={node ? highlighted : undefined}
         onSelect={(entry) => setSelected(entry.id)}
       />
+      {/* Room to scroll the end of the chart above the pinned details. */}
+      {node && <div aria-hidden className="h-[50vh] sm:hidden" />}
     </div>
   );
 }
