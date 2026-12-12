@@ -132,6 +132,34 @@ export async function unshareSubjectFromGroup(
   await tx.groupSubject.deleteMany({ where: { subjectId, groupId } });
 }
 
+/**
+ * Gives a person back the access their group provides to a subject, if their
+ * group has it shared. Used after a direct share is removed, because that
+ * share had taken the place of the group one.
+ */
+export async function restoreGroupAccess(
+  tx: Tx,
+  options: { subjectId: string; userId: string }
+) {
+  const { subjectId, userId } = options;
+  const user = await tx.user.findUnique({
+    where: { id: userId },
+    select: { groupId: true },
+  });
+  if (!user?.groupId) return;
+
+  const shared = await tx.groupSubject.findUnique({
+    where: { groupId_subjectId: { groupId: user.groupId, subjectId } },
+    select: { role: true },
+  });
+  if (!shared) return;
+
+  await tx.subjectShare.createMany({
+    data: [{ subjectId, userId, role: shared.role, groupId: user.groupId }],
+    skipDuplicates: true,
+  });
+}
+
 /** What the admin API returns for a group. */
 export const groupSelect = {
   id: true,

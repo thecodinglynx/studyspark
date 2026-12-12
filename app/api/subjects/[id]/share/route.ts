@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { z } from "zod";
 import { getCurrentSession } from "@/lib/auth";
+import { restoreGroupAccess } from "@/lib/groups";
 
 const shareSchema = z.object({
   username: z.string().min(3).max(32),
@@ -110,16 +111,28 @@ export async function DELETE(
     return NextResponse.json({ error: "User not found" }, { status: 404 });
   }
 
-  const removed = await prisma.subjectShare.deleteMany({
-    where: {
-      subjectId: params.id,
-      userId: userToShare.id,
-    },
+  // Only direct shares are removed here. Access that comes from a group ends
+  // when the subject stops being shared with that group.
+  const removed = await prisma.$transaction(async (tx) => {
+    const result = await tx.subjectShare.deleteMany({
+      where: {
+        subjectId: params.id,
+        userId: userToShare.id,
+        groupId: null,
+      },
+    });
+    if (result.count > 0) {
+      await restoreGroupAccess(tx, {
+        subjectId: params.id,
+        userId: userToShare.id,
+      });
+    }
+    return result;
   });
 
   if (removed.count === 0) {
     return NextResponse.json(
-      { error: "Subject is not shared with this user" },
+      { error: "Subject is not shared directly with this user" },
       { status: 404 }
     );
   }

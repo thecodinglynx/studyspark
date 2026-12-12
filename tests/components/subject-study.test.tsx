@@ -202,6 +202,27 @@ describe("SubjectStudy saving", () => {
     expect(fetchCall(fetchMock, 1).body).toMatchObject({ correct: 0, incorrect: 1 });
   });
 
+  it("counts at most two minutes for each answer, so idle time is left out", async () => {
+    vi.useFakeTimers({ toFake: ["Date"] });
+    try {
+      vi.setSystemTime(new Date("2025-01-01T10:00:00Z"));
+      const user = userEvent.setup();
+      const fetchMock = mockFetch(jsonResponse({}, 201));
+      renderStudy(makeCards(2));
+
+      vi.setSystemTime(new Date("2025-01-01T10:00:40Z"));
+      await user.click(button("Mark correct"));
+      // Left open for two days before the last card.
+      vi.setSystemTime(new Date("2025-01-03T10:00:00Z"));
+      await user.click(button("Mark correct"));
+
+      await waitFor(() => expect(fetchMock).toHaveBeenCalled());
+      expect(fetchCall(fetchMock).body.durationMin).toBe(3);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("rounds the elapsed time to minutes", async () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     try {
@@ -210,11 +231,11 @@ describe("SubjectStudy saving", () => {
       const fetchMock = mockFetch(jsonResponse({}, 201));
       renderStudy(makeCards(1));
 
-      vi.setSystemTime(new Date("2025-01-01T10:07:20Z"));
+      vi.setSystemTime(new Date("2025-01-01T10:01:40Z"));
       await user.click(button("Mark correct"));
 
       await waitFor(() => expect(fetchMock).toHaveBeenCalled());
-      expect(fetchCall(fetchMock).body.durationMin).toBe(7);
+      expect(fetchCall(fetchMock).body.durationMin).toBe(2);
     } finally {
       vi.useRealTimers();
     }

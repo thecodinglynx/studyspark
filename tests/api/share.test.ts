@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
 import { DELETE, POST } from "@/app/api/subjects/[id]/share/route";
+import { shareSubjectWithGroup } from "@/lib/groups";
 import { prisma } from "@/lib/prisma";
 import { signInAs } from "../helpers/auth";
 import {
   createFlashcardSubject,
+  createGroup,
   createUser,
   shareSubject,
 } from "../helpers/factories";
@@ -218,6 +220,48 @@ describe("sharing directly when the access came from a group", () => {
 
     expect(await prisma.subjectShare.findMany({ where: { userId: friend.id } })).toEqual([
       expect.objectContaining({ role: "EDITOR", groupId: null }),
+    ]);
+  });
+});
+
+describe("removing a direct share from a group member", () => {
+  async function groupSetup() {
+    const group = await createGroup("Karate club");
+    const owner = await createUser({ username: "owner", groupId: group.id });
+    const friend = await createUser({ username: "friend", groupId: group.id });
+    const { subject } = await createFlashcardSubject(owner.id);
+    await prisma.$transaction((tx) =>
+      shareSubjectWithGroup(tx, {
+        subjectId: subject.id,
+        ownerId: owner.id,
+        groupId: group.id,
+        role: "VIEWER",
+      })
+    );
+    signInAs(owner);
+    return { group, friend, subject };
+  }
+
+  it("puts back the access and role the group gives", async () => {
+    const { group, friend, subject } = await groupSetup();
+    await share(subject.id, { username: "friend", role: "EDITOR" });
+
+    const response = await unshare(subject.id, "friend");
+
+    expect(response.status).toBe(200);
+    expect(await prisma.subjectShare.findMany({ where: { userId: friend.id } })).toEqual([
+      expect.objectContaining({ role: "VIEWER", groupId: group.id }),
+    ]);
+  });
+
+  it("does not remove access that only comes from the group", async () => {
+    const { group, friend, subject } = await groupSetup();
+
+    const response = await unshare(subject.id, "friend");
+
+    expect(response.status).toBe(404);
+    expect(await prisma.subjectShare.findMany({ where: { userId: friend.id } })).toEqual([
+      expect.objectContaining({ groupId: group.id }),
     ]);
   });
 });

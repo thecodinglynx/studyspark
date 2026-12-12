@@ -18,6 +18,10 @@ import {
   type StudyCard,
 } from "@/lib/study-session";
 
+// The most one answer can add to the study time, so that a tab left open while
+// away from the desk is not counted as studying.
+const MAX_MS_PER_ANSWER = 2 * 60_000;
+
 // True in the browser, false while the server builds the page. See below.
 const subscribeNever = () => () => {};
 
@@ -55,7 +59,9 @@ export function SubjectStudy({
   const [completed, setCompleted] = useState(false);
   const [saving, setSaving] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [startedAt, setStartedAt] = useState<Date>(new Date());
+  // Time spent studying this run, and when the run started or was last answered.
+  const activeMsRef = useRef(0);
+  const lastActionRef = useRef<number | null>(null);
   const [sessionSaved, setSessionSaved] = useState(false);
   const [repeatIncorrect, setRepeatIncorrect] = useState(false);
   const [cardTallies, setCardTallies] = useState<
@@ -90,7 +96,8 @@ export function SubjectStudy({
       setCorrectCount(0);
       setIncorrectCount(0);
       setCompleted(false);
-      setStartedAt(new Date());
+      activeMsRef.current = 0;
+      lastActionRef.current = Date.now();
       setSessionSaved(false);
       autoSaveTriedRef.current = false;
       setCardTallies({});
@@ -212,6 +219,13 @@ export function SubjectStudy({
       return;
     }
 
+    const now = Date.now();
+    activeMsRef.current += Math.min(
+      now - (lastActionRef.current ?? now),
+      MAX_MS_PER_ANSWER
+    );
+    lastActionRef.current = now;
+
     setCardTallies((previous) => {
       const existing = previous[cardId] ?? { correct: 0, incorrect: 0 };
       const next = {
@@ -252,9 +266,10 @@ export function SubjectStudy({
     setSaving(true);
     setError(null);
 
-    const durationMin = Math.max(
-      1,
-      Math.round((Date.now() - startedAt.getTime()) / 60000)
+    // Between 1 minute and the most the server accepts for one session.
+    const durationMin = Math.min(
+      1440,
+      Math.max(1, Math.round(activeMsRef.current / 60_000))
     );
 
     try {
