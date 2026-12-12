@@ -33,7 +33,7 @@ describe("LineagePractice", () => {
         initialStats={{}}
         references={{
           ana: {
-            link: { label: "Ana Ray", url: "https://example.org/ana" },
+            link: { label: "Ana Ray", site: "Wikipedia", url: "https://example.org/ana" },
             image: {
               src: "/lineage-images/ana.jpg",
               caption: "Ana in 1950",

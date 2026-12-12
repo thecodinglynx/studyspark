@@ -2,6 +2,7 @@
  "bodhi": {
   "link": {
    "label": "Bodhidharma",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Bodhidharma"
   },
   "image": {
@@ -15,6 +16,7 @@
  "monks": {
   "link": {
    "label": "Shaolin Monastery",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Shaolin_Monastery"
   },
   "image": {
@@ -28,6 +30,7 @@
  "itosu": {
   "link": {
    "label": "Ankō Itosu",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Ank%C5%8D_Itosu"
   },
   "image": {
@@ -41,6 +44,7 @@
  "gichin": {
   "link": {
    "label": "Gichin Funakoshi",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Gichin_Funakoshi"
   },
   "image": {
@@ -54,6 +58,7 @@
  "aragaki": {
   "link": {
    "label": "Arakaki Seishō",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Arakaki_Seish%C5%8D"
   },
   "image": {
@@ -67,12 +72,14 @@
  "ruruko": {
   "link": {
    "label": "Ryū Ryū Ko",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Ry%C5%AB_Ry%C5%AB_Ko"
   }
  },
  "motobu": {
   "link": {
    "label": "Choki Motobu",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Motobu_Ch%C5%8Dki"
   },
   "image": {
@@ -86,6 +93,7 @@
  "higashionna": {
   "link": {
    "label": "Higaonna (Higashionna) Kanryō",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Higaonna_Kanry%C5%8D"
   },
   "image": {
@@ -99,12 +107,21 @@
  "mitose": {
   "link": {
    "label": "James Mitose",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/James_Mitose"
+  },
+  "image": {
+   "src": "/lineage-images/mitose.jpg",
+   "caption": "James Mitose, police booking photo",
+   "credit": "Los Angeles Police Department",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:JamesMasayoshi.jpg"
   }
  },
  "gigo": {
   "link": {
    "label": "Gigō Funakoshi",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Gig%C5%8D_Funakoshi"
   },
   "image": {
@@ -118,6 +135,7 @@
  "miyagi": {
   "link": {
    "label": "Chōjun Miyagi",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Ch%C5%8Djun_Miyagi"
   },
   "image": {
@@ -131,6 +149,7 @@
  "chow": {
   "link": {
    "label": "William Kwai-sun Chow",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/William_Kwai-sun_Chow"
   },
   "image": {
@@ -144,12 +163,14 @@
  "yagi": {
   "link": {
    "label": "Meitoku Yagi",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Meitoku_Yagi"
   }
  },
  "morio": {
   "link": {
    "label": "Morio Higaonna",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Morio_Higaonna"
   },
   "image": {
@@ -163,6 +184,7 @@
  "parker": {
   "link": {
    "label": "Ed Parker",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Ed_Parker"
   },
   "image": {
@@ -176,36 +198,48 @@
  "low": {
   "link": {
    "label": "Mentioned in the article on William Kwai-sun Chow",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/William_Kwai-sun_Chow"
   }
  },
  "emperado": {
   "link": {
-   "label": "Adriano Emperado",
-   "url": "https://en.wikipedia.org/wiki/Adriano_Directo_Emperado"
+   "label": "About Sijo Adriano D. Emperado",
+   "site": "KajTime",
+   "url": "https://www.kajtime.com/about"
+  },
+  "image": {
+   "src": "https://images.squarespace-cdn.com/content/v1/52f93fa6e4b072f830abc567/1403770137058-4MFW1YKG2ZM1BLJ79A5A/Sijo.jpeg",
+   "caption": "Adriano D. Emperado",
+   "credit": "Photo: KajTime",
+   "source": "https://www.kajtime.com/about"
   }
  },
  "mirakian": {
   "link": {
    "label": "Mentioned in the article on Meibukan",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Meibukan"
   }
  },
  "gascon": {
   "link": {
    "label": "Mentioned in the article on Simeone George Pesare",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Simeone_George_Pesare"
   }
  },
  "tung": {
   "link": {
    "label": "Mentioned in the article on Robert Trias",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Robert_Trias"
   }
  },
  "speakman": {
   "link": {
    "label": "Jeff Speakman",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Jeff_Speakman"
   },
   "image": {
@@ -218,19 +252,34 @@
  },
  "pesare": {
   "link": {
-   "label": "George Pesare",
-   "url": "https://en.wikipedia.org/wiki/Simeone_George_Pesare"
+   "label": "Grandmaster S. George Pesare",
+   "site": "georgepesare.com",
+   "url": "https://georgepesare.com/"
+  },
+  "image": {
+   "src": "https://georgepesare.com/images/George%20Pesare.jpg",
+   "caption": "George Pesare",
+   "credit": "Photo: georgepesare.com",
+   "source": "https://georgepesare.com/"
   }
  },
  "trias": {
   "link": {
    "label": "Robert Trias",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Robert_Trias"
+  },
+  "image": {
+   "src": "https://upload.wikimedia.org/wikipedia/en/2/2e/Robert_trias_-_photo.jpg",
+   "caption": "Robert Trias",
+   "credit": "Photo: Wikipedia (non-free image)",
+   "source": "https://en.wikipedia.org/wiki/File:Robert_trias_-_photo.jpg"
   }
  },
  "takeda": {
   "link": {
    "label": "Takeda Sōkaku",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Takeda_S%C5%8Dkaku"
   },
   "image": {
@@ -244,6 +293,7 @@
  "ueshiba": {
   "link": {
    "label": "Morihei Ueshiba",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Morihei_Ueshiba"
   },
   "image": {
@@ -257,25 +307,41 @@
  "okuyama": {
   "link": {
    "label": "Hakkō-ryū, the school Okuyama founded",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D-ry%C5%AB"
   }
  },
  "cerio": {
   "link": {
-   "label": "Nick Cerio",
-   "url": "https://en.wikipedia.org/wiki/Nicholas_Raymond_Cerio"
+   "label": "History of Nick Cerio's Kenpo",
+   "site": "NCK Bellingham",
+   "url": "https://www.nckbellingham.com/about-nck-bellingham.html"
+  },
+  "image": {
+   "src": "https://www.nckbellingham.com/uploads/1/2/9/2/129206574/cerio-2020-05-28-11-54-00-utc_orig.jpg",
+   "caption": "Nick Cerio",
+   "credit": "Photo: NCK Bellingham",
+   "source": "https://www.nckbellingham.com/about-nck-bellingham.html"
   }
  },
  "garron": {
   "link": {
    "label": "Larry Garron",
-   "url": "https://en.wikipedia.org/wiki/Larry_Garron"
+   "site": "City of Framingham",
+   "url": "https://www.framinghamma.gov/3960/Larry-Garron"
+  },
+  "image": {
+   "src": "https://www.framinghamma.gov/ImageRepository/Document?documentID=53371",
+   "caption": "Larry Garron in his football days",
+   "credit": "Photo: City of Framingham",
+   "source": "https://www.framinghamma.gov/3960/Larry-Garron"
   }
  },
  "villari": {
   "link": {
-   "label": "Mentioned in the article on Shaolin Kempo Karate",
-   "url": "https://en.wikipedia.org/wiki/Shaolin_Kempo_Karate"
+   "label": "Obituary of Frederick Villari II",
+   "site": "Glick Family Funeral Home",
+   "url": "https://www.glickfamilyfuneralhome.com/obituary/Frederick-VillariII"
   },
   "image": {
    "src": "/lineage-images/villari.png",
@@ -288,6 +354,7 @@
  "lohan18": {
   "link": {
    "label": "Luohanquan (Lohan fist)",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Luohanquan"
   },
   "image": {
@@ -301,6 +368,7 @@
  "lohanquan": {
   "link": {
    "label": "Luohanquan (Lohan fist)",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Luohanquan"
   },
   "image": {
@@ -314,6 +382,7 @@
  "crane": {
   "link": {
    "label": "Fujian White Crane",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Fujian_White_Crane"
   },
   "image": {
@@ -327,24 +396,28 @@
  "pinan": {
   "link": {
    "label": "Pinan forms",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Pinan"
   }
  },
  "kosho": {
   "link": {
    "label": "Mentioned in the article on James Mitose",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/James_Mitose"
   }
  },
  "taikyoku": {
   "link": {
    "label": "Taikyoku forms",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Taikyoku"
   }
  },
  "shotokan": {
   "link": {
    "label": "Shotokan",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Shotokan"
   },
   "image": {
@@ -358,6 +431,7 @@
  "nahate": {
   "link": {
    "label": "Okinawan martial arts",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Okinawan_martial_arts"
   },
   "image": {
@@ -371,6 +445,7 @@
  "goju": {
   "link": {
    "label": "Gōjū-ryū",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/G%C5%8Dj%C5%AB-ry%C5%AB"
   },
   "image": {
@@ -384,6 +459,7 @@
  "american": {
   "link": {
    "label": "American Kenpo Karate",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/American_Kenpo_Karate"
   },
   "image": {
@@ -397,24 +473,28 @@
  "kajukenpo": {
   "link": {
    "label": "Kajukenbo",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Kajukenbo"
   }
  },
  "karazenpo": {
   "link": {
    "label": "Mentioned in the article on Simeone George Pesare",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Simeone_George_Pesare"
   }
  },
  "bukedo": {
   "link": {
    "label": "Mentioned in the article on Larry Garron",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Larry_Garron"
   }
  },
  "shaolin": {
   "link": {
    "label": "Shaolin Kempo Karate",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Shaolin_Kempo_Karate"
   },
   "image": {
@@ -428,31 +508,49 @@
  "hakkojj": {
   "link": {
    "label": "Hakkō-ryū",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D-ry%C5%AB"
   }
  },
  "hakkoryo": {
   "link": {
    "label": "Hakkō-ryū",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D-ry%C5%AB"
   }
  },
  "yoshitsune": {
   "link": {
    "label": "Mentioned in the article on Larry Garron",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Larry_Garron"
   }
  },
  "menkyo-garron": {
   "link": {
    "label": "Menkyo kaiden",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Menkyo_kaiden"
   }
  },
  "menkyo-saito": {
   "link": {
    "label": "Menkyo kaiden",
+   "site": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Menkyo_kaiden"
+  }
+ },
+ "cervizzi": {
+  "link": {
+   "label": "Grandmaster Paul Cervizzi",
+   "site": "Cervizzi's Martial Arts Academy",
+   "url": "https://cervizzismartialarts.com/cervizzi-instructors/"
+  },
+  "image": {
+   "src": "https://cervizzismartialarts.com/wp-content/uploads/sites/12/2019/04/Paul-Cervizzi.jpg",
+   "caption": "Paul Cervizzi",
+   "credit": "Photo: Cervizzi's Martial Arts Academy",
+   "source": "https://cervizzismartialarts.com/cervizzi-instructors/"
   }
  }
 }

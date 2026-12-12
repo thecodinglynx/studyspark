@@ -60,6 +60,10 @@ function Feedback({
 }
 
 function Picture({ image }: { image: NonNullable<LineageReference["image"]> }) {
+  // Some pictures are on other people's sites and can disappear.
+  const [missing, setMissing] = useState(false);
+  if (missing) return null;
+
   return (
     <figure className="w-40 shrink-0">
       <Image
@@ -68,6 +72,8 @@ function Picture({ image }: { image: NonNullable<LineageReference["image"]> }) {
         width={160}
         height={200}
         unoptimized
+        referrerPolicy="no-referrer"
+        onError={() => setMissing(true)}
         className="h-48 w-40 rounded-xl bg-white object-contain"
       />
       <figcaption className="mt-1 text-xs text-slate-400">
@@ -79,7 +85,7 @@ function Picture({ image }: { image: NonNullable<LineageReference["image"]> }) {
           rel="noopener noreferrer"
           className="underline hover:text-slate-200"
         >
-          {image.credit}, {image.license}
+          {image.license ? `${image.credit}, ${image.license}` : image.credit}
         </a>
       </figcaption>
     </figure>
@@ -215,7 +221,7 @@ export function Explore({
                   rel="noopener noreferrer"
                   className="text-blue-300 underline hover:text-blue-200"
                 >
-                  {reference.link.label} (Wikipedia)
+                  {reference.link.label} ({reference.link.site})
                 </a>
                 <span className="block text-xs text-slate-400">
                   Outside sources may differ from the school&apos;s chart. The
