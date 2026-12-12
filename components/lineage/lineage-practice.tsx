@@ -12,6 +12,7 @@ import type { AnswerMode } from "@/components/lineage/answer-form";
 import {
   itemKeys,
   type LineageChartData,
+  type LineageReferences,
   type LineageStats,
 } from "@/lib/lineage";
 
@@ -30,11 +31,13 @@ const subscribeNever = () => () => {};
 interface LineagePracticeProps {
   chart: LineageChartData;
   initialStats: LineageStats;
+  references?: LineageReferences;
 }
 
 export function LineagePractice({
   chart,
   initialStats,
+  references,
 }: LineagePracticeProps) {
   // Questions are drawn at random, so they are only drawn in the browser.
   const inBrowser = useSyncExternalStore(
@@ -124,7 +127,7 @@ export function LineagePractice({
 
       {inBrowser && (
         <>
-          {tab === "explore" && <Explore chart={chart} />}
+          {tab === "explore" && <Explore chart={chart} references={references} />}
           {tab === "fill" && <FillChart {...props} />}
           {tab === "trace" && <TracePath {...props} />}
           {tab === "styles" && <StyleOrigins {...props} />}

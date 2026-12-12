@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { AnswerForm, type AnswerMode } from "@/components/lineage/answer-form";
@@ -18,6 +19,8 @@ import {
   teachersOf,
   traceChallenges,
   type LineageChartData,
+  type LineageReference,
+  type LineageReferences,
   type LineageStats,
 } from "@/lib/lineage";
 
@@ -56,13 +59,47 @@ function Feedback({
   );
 }
 
+function Picture({ image }: { image: NonNullable<LineageReference["image"]> }) {
+  return (
+    <figure className="w-40 shrink-0">
+      <Image
+        src={image.src}
+        alt={image.caption}
+        width={160}
+        height={200}
+        unoptimized
+        className="h-48 w-40 rounded-xl bg-white object-contain"
+      />
+      <figcaption className="mt-1 text-xs text-slate-400">
+        {image.caption}
+        <br />
+        <a
+          href={image.source}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline hover:text-slate-200"
+        >
+          {image.credit}, {image.license}
+        </a>
+      </figcaption>
+    </figure>
+  );
+}
+
 /** Tap a person or style to see how it connects. */
-export function Explore({ chart }: { chart: LineageChartData }) {
+export function Explore({
+  chart,
+  references = {},
+}: {
+  chart: LineageChartData;
+  references?: LineageReferences;
+}) {
   const [selected, setSelected] = useState<string | null>(null);
   const [wholeLine, setWholeLine] = useState(false);
 
   const node = chart.nodes.find((entry) => entry.id === selected);
   const isPerson = node?.kind === "person";
+  const reference = node ? references[node.id] : undefined;
 
   const teachers = node && isPerson ? teachersOf(chart, node.id) : [];
   const students = node && isPerson ? studentsOf(chart, node.id) : [];
@@ -123,7 +160,8 @@ export function Explore({ chart }: { chart: LineageChartData }) {
       >
         {!node && <p>Tap a name or a style to see how it connects.</p>}
         {node && (
-          <>
+          <div className="flex flex-col-reverse gap-4 sm:flex-row sm:justify-between">
+            <div>
             <p className="text-lg font-semibold text-white">{node.name}</p>
             {isPerson ? (
               <dl className="mt-2 space-y-1">
@@ -169,7 +207,31 @@ export function Explore({ chart }: { chart: LineageChartData }) {
                 Clear
               </Button>
             </div>
-          </>
+            {reference ? (
+              <p className="mt-3">
+                <a
+                  href={reference.link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-300 underline hover:text-blue-200"
+                >
+                  {reference.link.label} (Wikipedia)
+                </a>
+                <span className="block text-xs text-slate-400">
+                  Outside sources may differ from the school&apos;s chart. The
+                  exam follows the chart.
+                </span>
+              </p>
+            ) : (
+              <p className="mt-3 text-xs text-slate-400">
+                No outside article found. Ask your instructor.
+              </p>
+            )}
+            </div>
+            {reference?.image && (
+              <Picture key={node.id} image={reference.image} />
+            )}
+          </div>
         )}
       </div>
       <LineageChart

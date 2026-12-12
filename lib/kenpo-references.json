@@ -1,0 +1,458 @@
+{
+ "bodhi": {
+  "link": {
+   "label": "Bodhidharma",
+   "url": "https://en.wikipedia.org/wiki/Bodhidharma"
+  },
+  "image": {
+   "src": "/lineage-images/bodhi.jpg",
+   "caption": "Bodhidharma, woodblock print by Yoshitoshi, 1887",
+   "credit": "Yoshitoshi",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:BodhidharmaYoshitoshi1887.jpg"
+  }
+ },
+ "monks": {
+  "link": {
+   "label": "Shaolin Monastery",
+   "url": "https://en.wikipedia.org/wiki/Shaolin_Monastery"
+  },
+  "image": {
+   "src": "/lineage-images/monks.jpg",
+   "caption": "The Shaolin Monastery",
+   "credit": "Gary Todd from Xinzheng, China",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199450903).jpg"
+  }
+ },
+ "itosu": {
+  "link": {
+   "label": "Ankō Itosu",
+   "url": "https://en.wikipedia.org/wiki/Ank%C5%8D_Itosu"
+  },
+  "image": {
+   "src": "/lineage-images/itosu.jpg",
+   "caption": "Photo believed to show Ankō Itosu",
+   "credit": "Andreas Quast",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Itosu_Anko_(1831_%E2%80%93_1915).jpg"
+  }
+ },
+ "gichin": {
+  "link": {
+   "label": "Gichin Funakoshi",
+   "url": "https://en.wikipedia.org/wiki/Gichin_Funakoshi"
+  },
+  "image": {
+   "src": "/lineage-images/gichin.jpg",
+   "caption": "Gichin Funakoshi",
+   "credit": "Funakoshi Gichin",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Funakoshi_Gichin.jpg"
+  }
+ },
+ "aragaki": {
+  "link": {
+   "label": "Arakaki Seishō",
+   "url": "https://en.wikipedia.org/wiki/Arakaki_Seish%C5%8D"
+  },
+  "image": {
+   "src": "/lineage-images/aragaki.jpg",
+   "caption": "Drawn portrait of Arakaki (Aragaki) Seisho",
+   "credit": "Okinawa Karate Kaikan",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seisho_Arakaki.jpg"
+  }
+ },
+ "ruruko": {
+  "link": {
+   "label": "Ryū Ryū Ko",
+   "url": "https://en.wikipedia.org/wiki/Ry%C5%AB_Ry%C5%AB_Ko"
+  }
+ },
+ "motobu": {
+  "link": {
+   "label": "Choki Motobu",
+   "url": "https://en.wikipedia.org/wiki/Motobu_Ch%C5%8Dki"
+  },
+  "image": {
+   "src": "/lineage-images/motobu.jpg",
+   "caption": "Choki Motobu",
+   "credit": "Motobu Choki",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Motobu_Choki.jpg"
+  }
+ },
+ "higashionna": {
+  "link": {
+   "label": "Higaonna (Higashionna) Kanryō",
+   "url": "https://en.wikipedia.org/wiki/Higaonna_Kanry%C5%8D"
+  },
+  "image": {
+   "src": "/lineage-images/higashionna.jpg",
+   "caption": "Higaonna (Higashionna) Kanryō",
+   "credit": "Higaonna Kanryo",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Higaonna_Kanryo.jpg"
+  }
+ },
+ "mitose": {
+  "link": {
+   "label": "James Mitose",
+   "url": "https://en.wikipedia.org/wiki/James_Mitose"
+  }
+ },
+ "gigo": {
+  "link": {
+   "label": "Gigō Funakoshi",
+   "url": "https://en.wikipedia.org/wiki/Gig%C5%8D_Funakoshi"
+  },
+  "image": {
+   "src": "/lineage-images/gigo.jpg",
+   "caption": "Gigō Funakoshi",
+   "credit": "disciples of sensei Yoshitaka Funakoshi",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Gigo_funakoshi.jpg"
+  }
+ },
+ "miyagi": {
+  "link": {
+   "label": "Chōjun Miyagi",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%8Djun_Miyagi"
+  },
+  "image": {
+   "src": "/lineage-images/miyagi.jpg",
+   "caption": "Chōjun Miyagi",
+   "credit": "Nakasone Genwa",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Miyagi_Chojun.jpg"
+  }
+ },
+ "chow": {
+  "link": {
+   "label": "William Kwai-sun Chow",
+   "url": "https://en.wikipedia.org/wiki/William_Kwai-sun_Chow"
+  },
+  "image": {
+   "src": "/lineage-images/chow.jpg",
+   "caption": "William Chow, 1981",
+   "credit": "International Shaolin Kenpo Association",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:William_Chow.jpg"
+  }
+ },
+ "yagi": {
+  "link": {
+   "label": "Meitoku Yagi",
+   "url": "https://en.wikipedia.org/wiki/Meitoku_Yagi"
+  }
+ },
+ "morio": {
+  "link": {
+   "label": "Morio Higaonna",
+   "url": "https://en.wikipedia.org/wiki/Morio_Higaonna"
+  },
+  "image": {
+   "src": "/lineage-images/morio.jpg",
+   "caption": "Morio Higaonna, 2016",
+   "credit": "Roman Boldyrev",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Morio_Higaonna_2016.jpg"
+  }
+ },
+ "parker": {
+  "link": {
+   "label": "Ed Parker",
+   "url": "https://en.wikipedia.org/wiki/Ed_Parker"
+  },
+  "image": {
+   "src": "/lineage-images/parker.jpg",
+   "caption": "Ed Parker, 1981",
+   "credit": "LuisFer Dominguez Serra",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ed_Parker_Chile_1981.jpg"
+  }
+ },
+ "low": {
+  "link": {
+   "label": "Mentioned in the article on William Kwai-sun Chow",
+   "url": "https://en.wikipedia.org/wiki/William_Kwai-sun_Chow"
+  }
+ },
+ "emperado": {
+  "link": {
+   "label": "Adriano Emperado",
+   "url": "https://en.wikipedia.org/wiki/Adriano_Directo_Emperado"
+  }
+ },
+ "mirakian": {
+  "link": {
+   "label": "Mentioned in the article on Meibukan",
+   "url": "https://en.wikipedia.org/wiki/Meibukan"
+  }
+ },
+ "gascon": {
+  "link": {
+   "label": "Mentioned in the article on Simeone George Pesare",
+   "url": "https://en.wikipedia.org/wiki/Simeone_George_Pesare"
+  }
+ },
+ "tung": {
+  "link": {
+   "label": "Mentioned in the article on Robert Trias",
+   "url": "https://en.wikipedia.org/wiki/Robert_Trias"
+  }
+ },
+ "speakman": {
+  "link": {
+   "label": "Jeff Speakman",
+   "url": "https://en.wikipedia.org/wiki/Jeff_Speakman"
+  },
+  "image": {
+   "src": "/lineage-images/speakman.jpg",
+   "caption": "Jeff Speakman, 2008",
+   "credit": "user:shakko",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jeff_Speakman_Moscow.jpg"
+  }
+ },
+ "pesare": {
+  "link": {
+   "label": "George Pesare",
+   "url": "https://en.wikipedia.org/wiki/Simeone_George_Pesare"
+  }
+ },
+ "trias": {
+  "link": {
+   "label": "Robert Trias",
+   "url": "https://en.wikipedia.org/wiki/Robert_Trias"
+  }
+ },
+ "takeda": {
+  "link": {
+   "label": "Takeda Sōkaku",
+   "url": "https://en.wikipedia.org/wiki/Takeda_S%C5%8Dkaku"
+  },
+  "image": {
+   "src": "/lineage-images/takeda.jpg",
+   "caption": "Takeda Sōkaku",
+   "credit": "Unknown author",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Takeda_Sokaku.jpg"
+  }
+ },
+ "ueshiba": {
+  "link": {
+   "label": "Morihei Ueshiba",
+   "url": "https://en.wikipedia.org/wiki/Morihei_Ueshiba"
+  },
+  "image": {
+   "src": "/lineage-images/ueshiba.jpg",
+   "caption": "Morihei Ueshiba, 1939",
+   "credit": "Unknown photographer",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Morihei_Ueshiba_1939.jpg"
+  }
+ },
+ "okuyama": {
+  "link": {
+   "label": "Hakkō-ryū, the school Okuyama founded",
+   "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D-ry%C5%AB"
+  }
+ },
+ "cerio": {
+  "link": {
+   "label": "Nick Cerio",
+   "url": "https://en.wikipedia.org/wiki/Nicholas_Raymond_Cerio"
+  }
+ },
+ "garron": {
+  "link": {
+   "label": "Larry Garron",
+   "url": "https://en.wikipedia.org/wiki/Larry_Garron"
+  }
+ },
+ "villari": {
+  "link": {
+   "label": "Mentioned in the article on Shaolin Kempo Karate",
+   "url": "https://en.wikipedia.org/wiki/Shaolin_Kempo_Karate"
+  },
+  "image": {
+   "src": "/lineage-images/villari.png",
+   "caption": "Crest of Villari's Shaolin Kempo Karate",
+   "credit": "Kurtsayin",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:VillarisSKKCrest.svg"
+  }
+ },
+ "lohan18": {
+  "link": {
+   "label": "Luohanquan (Lohan fist)",
+   "url": "https://en.wikipedia.org/wiki/Luohanquan"
+  },
+  "image": {
+   "src": "/lineage-images/lohan18.jpg",
+   "caption": "Shaolin monks in training",
+   "credit": "Shi Deru (a.k.a. Shawn Xiangyang Liu)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shi_DeRu_and_Shi_DeYang.jpg"
+  }
+ },
+ "lohanquan": {
+  "link": {
+   "label": "Luohanquan (Lohan fist)",
+   "url": "https://en.wikipedia.org/wiki/Luohanquan"
+  },
+  "image": {
+   "src": "/lineage-images/lohanquan.jpg",
+   "caption": "Shaolin monks in training",
+   "credit": "Shi Deru (a.k.a. Shawn Xiangyang Liu)",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shi_DeRu_and_Shi_DeYang.jpg"
+  }
+ },
+ "crane": {
+  "link": {
+   "label": "Fujian White Crane",
+   "url": "https://en.wikipedia.org/wiki/Fujian_White_Crane"
+  },
+  "image": {
+   "src": "/lineage-images/crane.jpg",
+   "caption": "Old drawing of White Crane boxing",
+   "credit": "BinViper",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:White_Crane_(kung_fu_style,_drawing).jpg"
+  }
+ },
+ "pinan": {
+  "link": {
+   "label": "Pinan forms",
+   "url": "https://en.wikipedia.org/wiki/Pinan"
+  }
+ },
+ "kosho": {
+  "link": {
+   "label": "Mentioned in the article on James Mitose",
+   "url": "https://en.wikipedia.org/wiki/James_Mitose"
+  }
+ },
+ "taikyoku": {
+  "link": {
+   "label": "Taikyoku forms",
+   "url": "https://en.wikipedia.org/wiki/Taikyoku"
+  }
+ },
+ "shotokan": {
+  "link": {
+   "label": "Shotokan",
+   "url": "https://en.wikipedia.org/wiki/Shotokan"
+  },
+  "image": {
+   "src": "/lineage-images/shotokan.png",
+   "caption": "“Shōtōkan” in Japanese characters",
+   "credit": "Harkonnen2",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shotokan_japanese.svg"
+  }
+ },
+ "nahate": {
+  "link": {
+   "label": "Okinawan martial arts",
+   "url": "https://en.wikipedia.org/wiki/Okinawan_martial_arts"
+  },
+  "image": {
+   "src": "/lineage-images/nahate.jpg",
+   "caption": "Karate training at Shuri Castle",
+   "credit": "Nakasone Genwa",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Karate_ShuriCastle.jpg"
+  }
+ },
+ "goju": {
+  "link": {
+   "label": "Gōjū-ryū",
+   "url": "https://en.wikipedia.org/wiki/G%C5%8Dj%C5%AB-ry%C5%AB"
+  },
+  "image": {
+   "src": "/lineage-images/goju.jpg",
+   "caption": "Chōjun Miyagi, founder of Gōjū-ryū",
+   "credit": "Nakasone Genwa",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Miyagi_Chojun.jpg"
+  }
+ },
+ "american": {
+  "link": {
+   "label": "American Kenpo Karate",
+   "url": "https://en.wikipedia.org/wiki/American_Kenpo_Karate"
+  },
+  "image": {
+   "src": "/lineage-images/american.jpg",
+   "caption": "American Kenpo double punch",
+   "credit": "Rodomontade",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:American_Kenpo_Double_Punch.jpg"
+  }
+ },
+ "kajukenpo": {
+  "link": {
+   "label": "Kajukenbo",
+   "url": "https://en.wikipedia.org/wiki/Kajukenbo"
+  }
+ },
+ "karazenpo": {
+  "link": {
+   "label": "Mentioned in the article on Simeone George Pesare",
+   "url": "https://en.wikipedia.org/wiki/Simeone_George_Pesare"
+  }
+ },
+ "bukedo": {
+  "link": {
+   "label": "Mentioned in the article on Larry Garron",
+   "url": "https://en.wikipedia.org/wiki/Larry_Garron"
+  }
+ },
+ "shaolin": {
+  "link": {
+   "label": "Shaolin Kempo Karate",
+   "url": "https://en.wikipedia.org/wiki/Shaolin_Kempo_Karate"
+  },
+  "image": {
+   "src": "/lineage-images/shaolin.png",
+   "caption": "Crest of Villari's Shaolin Kempo Karate",
+   "credit": "Kurtsayin",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:VillarisSKKCrest.svg"
+  }
+ },
+ "hakkojj": {
+  "link": {
+   "label": "Hakkō-ryū",
+   "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D-ry%C5%AB"
+  }
+ },
+ "hakkoryo": {
+  "link": {
+   "label": "Hakkō-ryū",
+   "url": "https://en.wikipedia.org/wiki/Hakk%C5%8D-ry%C5%AB"
+  }
+ },
+ "yoshitsune": {
+  "link": {
+   "label": "Mentioned in the article on Larry Garron",
+   "url": "https://en.wikipedia.org/wiki/Larry_Garron"
+  }
+ },
+ "menkyo-garron": {
+  "link": {
+   "label": "Menkyo kaiden",
+   "url": "https://en.wikipedia.org/wiki/Menkyo_kaiden"
+  }
+ },
+ "menkyo-saito": {
+  "link": {
+   "label": "Menkyo kaiden",
+   "url": "https://en.wikipedia.org/wiki/Menkyo_kaiden"
+  }
+ }
+}

@@ -57,6 +57,21 @@ export const lineageSchema = z
 export type LineageChartData = z.infer<typeof lineageSchema>;
 export type LineageNode = LineageChartData["nodes"][number];
 
+/** Where to read more about a node, and a freely licensed picture of it. */
+export interface LineageReference {
+  link: { label: string; url: string };
+  image?: {
+    src: string;
+    caption: string;
+    // The licence requires naming the author and linking to the original.
+    credit: string;
+    license: string;
+    source: string;
+  };
+}
+
+export type LineageReferences = Record<string, LineageReference>;
+
 /** Right and wrong answers so far, by item key. */
 export type LineageStats = Record<
   string,

@@ -24,6 +24,41 @@ describe("LineagePractice", () => {
     expect(screen.getByText("Taught:").parentElement).toHaveTextContent("Dee Öno");
   });
 
+  it("links to an article and credits the picture", async () => {
+    const user = userEvent.setup();
+    mockFetch();
+    render(
+      <LineagePractice
+        chart={testChart()}
+        initialStats={{}}
+        references={{
+          ana: {
+            link: { label: "Ana Ray", url: "https://example.org/ana" },
+            image: {
+              src: "/lineage-images/ana.jpg",
+              caption: "Ana in 1950",
+              credit: "A. Photographer",
+              license: "CC0",
+              source: "https://example.org/file",
+            },
+          },
+        }}
+      />
+    );
+
+    await user.click(button("Ana Ray"));
+    expect(screen.getByRole("link", { name: "Ana Ray (Wikipedia)" })).toHaveAttribute(
+      "href",
+      "https://example.org/ana"
+    );
+    expect(screen.getByRole("img", { name: "Ana in 1950" })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "A. Photographer, CC0" })).toBeInTheDocument();
+
+    await user.click(button("Ben Sato"));
+    expect(screen.getByText(/No outside article found/)).toBeInTheDocument();
+    expect(screen.queryByRole("img")).not.toBeInTheDocument();
+  });
+
   it("blanks names, marks a typed answer and saves it", async () => {
     // Keeps the draw order fixed.
     vi.spyOn(Math, "random").mockReturnValue(0.5);
