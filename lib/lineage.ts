@@ -1,6 +1,6 @@
 /**
  * A lineage chart: who taught whom, and who taught each style, form or title.
- * This module holds the file format and the rules of the practice activities.
+ * This module holds the chart's format and the rules of the practice activities.
  * It is used by both the server and the browser.
  */
 import { z } from "zod";
@@ -33,19 +33,11 @@ const edgeSchema = z.object({
   path: z.string().max(400).regex(/^[MLHVCSQTAZmlhvcsqtaz0-9 ,.-]+$/),
 });
 
-const noteSchema = z.object({
-  lines: z.array(text).min(1).max(6),
-  x: coordinate,
-  y: coordinate,
-  anchor: z.enum(["start", "middle", "end"]).default("start"),
-});
-
 export const lineageSchema = z
   .object({
     viewBox: z.tuple([coordinate, coordinate, coordinate, coordinate]),
     nodes: z.array(nodeSchema).min(2).max(300),
     edges: z.array(edgeSchema).min(1).max(600),
-    notes: z.array(noteSchema).max(100).default([]),
   })
   .superRefine((chart, context) => {
     const kinds = new Map(chart.nodes.map((node) => [node.id, node.kind]));

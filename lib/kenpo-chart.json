@@ -1,0 +1,1312 @@
+{
+ "viewBox": [
+  40,
+  80,
+  1360,
+  1690
+ ],
+ "nodes": [
+  {
+   "id": "bodhi",
+   "name": "Bodhidharma",
+   "lines": [
+    "Bodhidharma"
+   ],
+   "kind": "person",
+   "x": 301,
+   "y": 133,
+   "width": 127,
+   "height": 55,
+   "aliases": []
+  },
+  {
+   "id": "monks",
+   "name": "Shaolin Monks",
+   "lines": [
+    "Monks"
+   ],
+   "kind": "person",
+   "x": 299,
+   "y": 242,
+   "width": 127,
+   "height": 56,
+   "aliases": [
+    "Monks",
+    "Shaolin Monks",
+    "Monks"
+   ]
+  },
+  {
+   "id": "itosu",
+   "name": "Ankō Itosu",
+   "lines": [
+    "Ankō Itosu"
+   ],
+   "kind": "person",
+   "x": 297,
+   "y": 348,
+   "width": 129,
+   "height": 57,
+   "aliases": [
+    "Itosu"
+   ]
+  },
+  {
+   "id": "gichin",
+   "name": "Gichin Funakoshi",
+   "lines": [
+    "Gichin",
+    "Funakoshi"
+   ],
+   "kind": "person",
+   "x": 608,
+   "y": 340,
+   "width": 128,
+   "height": 59,
+   "aliases": [
+    "Gichin"
+   ]
+  },
+  {
+   "id": "aragaki",
+   "name": "Aragaki Seisho",
+   "lines": [
+    "Aragaki",
+    "Seisho"
+   ],
+   "kind": "person",
+   "x": 881,
+   "y": 338,
+   "width": 130,
+   "height": 58,
+   "aliases": [
+    "Seisho"
+   ]
+  },
+  {
+   "id": "ruruko",
+   "name": "RuRuKo",
+   "lines": [
+    "RuRuKo"
+   ],
+   "kind": "person",
+   "x": 1086,
+   "y": 335,
+   "width": 130,
+   "height": 57,
+   "aliases": []
+  },
+  {
+   "id": "motobu",
+   "name": "Choki Motobu",
+   "lines": [
+    "Choki",
+    "Motobu"
+   ],
+   "kind": "person",
+   "x": 296,
+   "y": 457,
+   "width": 129,
+   "height": 56,
+   "aliases": [
+    "Motobu"
+   ]
+  },
+  {
+   "id": "higashionna",
+   "name": "Higashionna",
+   "lines": [
+    "Higashionna"
+   ],
+   "kind": "person",
+   "x": 883,
+   "y": 454,
+   "width": 130,
+   "height": 57,
+   "aliases": []
+  },
+  {
+   "id": "yama",
+   "name": "Paul Yamaguchi",
+   "lines": [
+    "Paul Yamaguchi"
+   ],
+   "kind": "person",
+   "x": 72,
+   "y": 527,
+   "width": 164,
+   "height": 30,
+   "aliases": [
+    "Yamaguchi"
+   ]
+  },
+  {
+   "id": "keawe",
+   "name": "Arthur Keawe",
+   "lines": [
+    "Arthur Keawe"
+   ],
+   "kind": "person",
+   "x": 72,
+   "y": 557,
+   "width": 164,
+   "height": 30,
+   "aliases": [
+    "Keawe"
+   ]
+  },
+  {
+   "id": "young",
+   "name": "Thomas Young",
+   "lines": [
+    "Thomas Young"
+   ],
+   "kind": "person",
+   "x": 72,
+   "y": 587,
+   "width": 164,
+   "height": 30,
+   "aliases": [
+    "Young"
+   ]
+  },
+  {
+   "id": "naka",
+   "name": "Jiro Nakamura",
+   "lines": [
+    "Jiro Nakamura"
+   ],
+   "kind": "person",
+   "x": 72,
+   "y": 617,
+   "width": 164,
+   "height": 30,
+   "aliases": [
+    "Nakamura"
+   ]
+  },
+  {
+   "id": "low",
+   "name": "Bobby Low",
+   "lines": [
+    "Bobby Low"
+   ],
+   "kind": "person",
+   "x": 72,
+   "y": 647,
+   "width": 164,
+   "height": 30,
+   "aliases": [
+    "Low"
+   ]
+  },
+  {
+   "id": "mitose",
+   "name": "James Mitose",
+   "lines": [
+    "James",
+    "Mitose",
+    "(1941 Hawaii)"
+   ],
+   "kind": "person",
+   "x": 293,
+   "y": 571,
+   "width": 131,
+   "height": 59,
+   "aliases": [
+    "Mitose"
+   ]
+  },
+  {
+   "id": "gigo",
+   "name": "Gigō Funakoshi",
+   "lines": [
+    "Gigō",
+    "Funakoshi"
+   ],
+   "kind": "person",
+   "x": 610,
+   "y": 577,
+   "width": 129,
+   "height": 59,
+   "aliases": [
+    "Gigo"
+   ]
+  },
+  {
+   "id": "miyagi",
+   "name": "Chojun Miyagi",
+   "lines": [
+    "Chojun",
+    "Miyagi"
+   ],
+   "kind": "person",
+   "x": 885,
+   "y": 569,
+   "width": 131,
+   "height": 59,
+   "aliases": [
+    "Miyagi"
+   ]
+  },
+  {
+   "id": "chow",
+   "name": "William Chow",
+   "lines": [
+    "William",
+    "Chow"
+   ],
+   "kind": "person",
+   "x": 292,
+   "y": 687,
+   "width": 131,
+   "height": 58,
+   "aliases": [
+    "Chow"
+   ]
+  },
+  {
+   "id": "yagi",
+   "name": "Yagi",
+   "lines": [
+    "Yagi"
+   ],
+   "kind": "person",
+   "x": 887,
+   "y": 688,
+   "width": 131,
+   "height": 57,
+   "aliases": []
+  },
+  {
+   "id": "morio",
+   "name": "Morio Higionna",
+   "lines": [
+    "Morio",
+    "Higionna"
+   ],
+   "kind": "person",
+   "x": 1096,
+   "y": 683,
+   "width": 134,
+   "height": 58,
+   "aliases": [
+    "Morio Higashionna",
+    "Higionna"
+   ]
+  },
+  {
+   "id": "parker",
+   "name": "Ed Parker",
+   "lines": [
+    "Ed Parker"
+   ],
+   "kind": "person",
+   "x": 76,
+   "y": 807,
+   "width": 133,
+   "height": 56,
+   "aliases": [
+    "Parker"
+   ]
+  },
+  {
+   "id": "emperado",
+   "name": "Adriano Emperado",
+   "lines": [
+    "Adriano",
+    "Emperado"
+   ],
+   "kind": "person",
+   "x": 290,
+   "y": 806,
+   "width": 132,
+   "height": 56,
+   "aliases": [
+    "Emperado"
+   ]
+  },
+  {
+   "id": "mirakian",
+   "name": "Anthony Mirakian",
+   "lines": [
+    "Anthony",
+    "Mirakian"
+   ],
+   "kind": "person",
+   "x": 889,
+   "y": 805,
+   "width": 133,
+   "height": 57,
+   "aliases": [
+    "Mirakian"
+   ]
+  },
+  {
+   "id": "gascon",
+   "name": "Victor 'Sonny' Gascon",
+   "lines": [
+    "Victor 'Sonny'",
+    "Gascon"
+   ],
+   "kind": "person",
+   "x": 287,
+   "y": 920,
+   "width": 135,
+   "height": 62,
+   "aliases": [
+    "Sonny Gascon",
+    "Victor Gascon",
+    "Gascon"
+   ]
+  },
+  {
+   "id": "tung",
+   "name": "Tung Gee Hsing",
+   "lines": [
+    "Tung Gee",
+    "Hsing"
+   ],
+   "kind": "person",
+   "x": 612,
+   "y": 908,
+   "width": 131,
+   "height": 60,
+   "aliases": [
+    "Hsing"
+   ]
+  },
+  {
+   "id": "speakman",
+   "name": "Jeff Speakman",
+   "lines": [
+    "Jeff",
+    "Speakman"
+   ],
+   "kind": "person",
+   "x": 69,
+   "y": 1045,
+   "width": 132,
+   "height": 61,
+   "aliases": [
+    "Speakman"
+   ]
+  },
+  {
+   "id": "pesare",
+   "name": "George Pesare",
+   "lines": [
+    "George Pesare",
+    "1962 Rhode Island"
+   ],
+   "kind": "person",
+   "x": 284,
+   "y": 1043,
+   "width": 135,
+   "height": 61,
+   "aliases": [
+    "Pesare"
+   ]
+  },
+  {
+   "id": "trias",
+   "name": "Robert Trias",
+   "lines": [
+    "Robert Trias",
+    "(1946 Phoenix)"
+   ],
+   "kind": "person",
+   "x": 611,
+   "y": 1039,
+   "width": 133,
+   "height": 61,
+   "aliases": [
+    "Trias"
+   ]
+  },
+  {
+   "id": "takeda",
+   "name": "Takeda",
+   "lines": [
+    "Takeda"
+   ],
+   "kind": "person",
+   "x": 894,
+   "y": 971,
+   "width": 135,
+   "height": 59,
+   "aliases": []
+  },
+  {
+   "id": "ueshiba",
+   "name": "Morihei Ueshiba",
+   "lines": [
+    "Morihei",
+    "Ueshiba",
+    "(aikido)"
+   ],
+   "kind": "person",
+   "x": 1113,
+   "y": 968,
+   "width": 137,
+   "height": 60,
+   "aliases": [
+    "Ueshiba",
+    "Ueshiba"
+   ]
+  },
+  {
+   "id": "okuyama",
+   "name": "Okuyama",
+   "lines": [
+    "Okuyama"
+   ],
+   "kind": "person",
+   "x": 897,
+   "y": 1092,
+   "width": 136,
+   "height": 61,
+   "aliases": []
+  },
+  {
+   "id": "cerio",
+   "name": "Nick Cerio",
+   "lines": [
+    "Nick Cerio"
+   ],
+   "kind": "person",
+   "x": 280,
+   "y": 1166,
+   "width": 137,
+   "height": 60,
+   "aliases": [
+    "Cerio"
+   ]
+  },
+  {
+   "id": "garron",
+   "name": "Larry Garron",
+   "lines": [
+    "Larry Garron"
+   ],
+   "kind": "person",
+   "x": 612,
+   "y": 1162,
+   "width": 135,
+   "height": 60,
+   "aliases": [
+    "Garron"
+   ]
+  },
+  {
+   "id": "saito",
+   "name": "Junji Saito",
+   "lines": [
+    "Junji Saito"
+   ],
+   "kind": "person",
+   "x": 900,
+   "y": 1214,
+   "width": 139,
+   "height": 62,
+   "aliases": [
+    "Saito"
+   ]
+  },
+  {
+   "id": "villari",
+   "name": "Fred Villari",
+   "lines": [
+    "Fred Villari"
+   ],
+   "kind": "person",
+   "x": 278,
+   "y": 1288,
+   "width": 137,
+   "height": 61,
+   "aliases": [
+    "Villari"
+   ]
+  },
+  {
+   "id": "dsr",
+   "name": "Michael Depasquale Sr.",
+   "lines": [
+    "Michael",
+    "Depasquale Sr."
+   ],
+   "kind": "person",
+   "x": 903,
+   "y": 1338,
+   "width": 138,
+   "height": 66,
+   "aliases": [
+    "Depasquale Sr"
+   ]
+  },
+  {
+   "id": "materra",
+   "name": "Charles Materra",
+   "lines": [
+    "Charles",
+    "Materra"
+   ],
+   "kind": "person",
+   "x": 277,
+   "y": 1413,
+   "width": 138,
+   "height": 65,
+   "aliases": [
+    "Materra"
+   ]
+  },
+  {
+   "id": "djr",
+   "name": "Michael Depasquale Jr.",
+   "lines": [
+    "Michael",
+    "Depasquale Jr."
+   ],
+   "kind": "person",
+   "x": 906,
+   "y": 1469,
+   "width": 138,
+   "height": 64,
+   "aliases": [
+    "Depasquale Jr"
+   ]
+  },
+  {
+   "id": "taylor",
+   "name": "Paul Taylor",
+   "lines": [
+    "Paul Taylor"
+   ],
+   "kind": "person",
+   "x": 276,
+   "y": 1542,
+   "width": 138,
+   "height": 63,
+   "aliases": [
+    "Taylor"
+   ]
+  },
+  {
+   "id": "cervizzi",
+   "name": "Paul Cervizzi",
+   "lines": [
+    "Paul",
+    "Cervizzi"
+   ],
+   "kind": "person",
+   "x": 279,
+   "y": 1667,
+   "width": 138,
+   "height": 64,
+   "aliases": [
+    "Cervizzi"
+   ]
+  },
+  {
+   "id": "thomas",
+   "name": "Jim Thomas",
+   "lines": [
+    "Jim Thomas"
+   ],
+   "kind": "person",
+   "x": 613,
+   "y": 1667,
+   "width": 139,
+   "height": 64,
+   "aliases": [
+    "Thomas"
+   ]
+  },
+  {
+   "id": "lohan18",
+   "name": "18 hands of Lohan",
+   "lines": [
+    "18 hands",
+    "of Lohan"
+   ],
+   "kind": "style",
+   "x": 527,
+   "y": 104,
+   "width": 136,
+   "height": 92,
+   "aliases": []
+  },
+  {
+   "id": "lohanquan",
+   "name": "Lohan Quan",
+   "lines": [
+    "Lohan",
+    "Quan"
+   ],
+   "kind": "style",
+   "x": 874,
+   "y": 201,
+   "width": 136,
+   "height": 92,
+   "aliases": []
+  },
+  {
+   "id": "crane",
+   "name": "Whooping Crane Kungfu",
+   "lines": [
+    "Whooping",
+    "Crane",
+    "Kungfu"
+   ],
+   "kind": "style",
+   "x": 1077,
+   "y": 200,
+   "width": 140,
+   "height": 100,
+   "aliases": []
+  },
+  {
+   "id": "pinan",
+   "name": "Pinan forms",
+   "lines": [
+    "Pinan",
+    "forms"
+   ],
+   "kind": "style",
+   "x": 124,
+   "y": 280,
+   "width": 132,
+   "height": 90,
+   "aliases": []
+  },
+  {
+   "id": "kosho",
+   "name": "Kosho Shōrei-ryu Kenpo",
+   "lines": [
+    "Kosho",
+    "Shōrei-ryu",
+    "Kenpo"
+   ],
+   "kind": "style",
+   "x": 95,
+   "y": 418,
+   "width": 136,
+   "height": 104,
+   "aliases": []
+  },
+  {
+   "id": "taikyoku",
+   "name": "Taikyokou forms",
+   "lines": [
+    "Taikyokou",
+    "forms"
+   ],
+   "kind": "style",
+   "x": 500,
+   "y": 444,
+   "width": 136,
+   "height": 96,
+   "aliases": []
+  },
+  {
+   "id": "shotokan",
+   "name": "Shotokan",
+   "lines": [
+    "Shotokan"
+   ],
+   "kind": "style",
+   "x": 699,
+   "y": 438,
+   "width": 136,
+   "height": 92,
+   "aliases": []
+  },
+  {
+   "id": "nahate",
+   "name": "Naha-te",
+   "lines": [
+    "Naha-te"
+   ],
+   "kind": "style",
+   "x": 1086,
+   "y": 434,
+   "width": 136,
+   "height": 92,
+   "aliases": []
+  },
+  {
+   "id": "goju",
+   "name": "Okinawan goju",
+   "lines": [
+    "okinawan",
+    "goju"
+   ],
+   "kind": "style",
+   "x": 1088,
+   "y": 550,
+   "width": 140,
+   "height": 92,
+   "aliases": []
+  },
+  {
+   "id": "american",
+   "name": "American Kenpo",
+   "lines": [
+    "American",
+    "Kenpo"
+   ],
+   "kind": "style",
+   "x": 74,
+   "y": 683,
+   "width": 140,
+   "height": 86,
+   "aliases": []
+  },
+  {
+   "id": "kajukenpo",
+   "name": "Kajukenpo",
+   "lines": [
+    "Kajukenpo"
+   ],
+   "kind": "style",
+   "x": 476,
+   "y": 727,
+   "width": 140,
+   "height": 90,
+   "aliases": []
+  },
+  {
+   "id": "karazenpo",
+   "name": "Karazenpo Go Shinjutsu",
+   "lines": [
+    "Karazenpo",
+    "Go",
+    "Shinjutsu."
+   ],
+   "kind": "style",
+   "x": 508,
+   "y": 834,
+   "width": 104,
+   "height": 100,
+   "aliases": []
+  },
+  {
+   "id": "bukedo",
+   "name": "Bukedo",
+   "lines": [
+    "Bukedo"
+   ],
+   "kind": "style",
+   "x": 445,
+   "y": 1029,
+   "width": 140,
+   "height": 90,
+   "aliases": []
+  },
+  {
+   "id": "kenpo5",
+   "name": "Kenpo 5.0 (grappling)",
+   "lines": [
+    "kenpo 5.0",
+    "(grappling)"
+   ],
+   "kind": "style",
+   "x": 60,
+   "y": 1156,
+   "width": 144,
+   "height": 94,
+   "aliases": []
+  },
+  {
+   "id": "hakkojj",
+   "name": "Hakko Ryu JuJutsu",
+   "lines": [
+    "Hakko",
+    "Ryu",
+    "JuJutsu"
+   ],
+   "kind": "style",
+   "x": 1113,
+   "y": 1070,
+   "width": 114,
+   "height": 104,
+   "aliases": []
+  },
+  {
+   "id": "menkyo-saito",
+   "name": "shihan menkyo Kaiden San dai kichu",
+   "lines": [
+    "shihan menkyo",
+    "Kaiden San dai",
+    "kichu*"
+   ],
+   "kind": "title",
+   "x": 1120,
+   "y": 1192,
+   "width": 216,
+   "height": 100,
+   "aliases": []
+  },
+  {
+   "id": "shaolin",
+   "name": "Shaolin Kenpo",
+   "lines": [
+    "Shaolin",
+    "Kenpo"
+   ],
+   "kind": "style",
+   "x": 58,
+   "y": 1271,
+   "width": 144,
+   "height": 94,
+   "aliases": []
+  },
+  {
+   "id": "menkyo-garron",
+   "name": "shihan menkyo Kaiden San dai kichu",
+   "lines": [
+    "shihan menkyo",
+    "Kaiden San dai",
+    "kichu*"
+   ],
+   "kind": "title",
+   "x": 572,
+   "y": 1346,
+   "width": 196,
+   "height": 96,
+   "aliases": []
+  },
+  {
+   "id": "hakkoryo",
+   "name": "Hakko-ryo",
+   "lines": [
+    "Hakko-ryo"
+   ],
+   "kind": "style",
+   "x": 1115,
+   "y": 1333,
+   "width": 136,
+   "height": 98,
+   "aliases": []
+  },
+  {
+   "id": "yoshitsune",
+   "name": "Yoshitsune Jujutsu system",
+   "lines": [
+    "Yoshitsune",
+    "Jujutsu",
+    "system"
+   ],
+   "kind": "style",
+   "x": 1125,
+   "y": 1461,
+   "width": 144,
+   "height": 114,
+   "aliases": []
+  }
+ ],
+ "edges": [
+  {
+   "from": "bodhi",
+   "to": "lohan18",
+   "twoWay": false,
+   "path": "M532,155 L430,159"
+  },
+  {
+   "from": "bodhi",
+   "to": "monks",
+   "twoWay": false,
+   "path": "M363,190 V241"
+  },
+  {
+   "from": "monks",
+   "to": "itosu",
+   "twoWay": false,
+   "path": "M362,298 V346"
+  },
+  {
+   "from": "itosu",
+   "to": "pinan",
+   "twoWay": false,
+   "path": "M250,343 L295,353"
+  },
+  {
+   "from": "itosu",
+   "to": "gichin",
+   "twoWay": false,
+   "path": "M426,376 L606,372"
+  },
+  {
+   "from": "aragaki",
+   "to": "gichin",
+   "twoWay": false,
+   "path": "M880,369 L737,368"
+  },
+  {
+   "from": "itosu",
+   "to": "motobu",
+   "twoWay": false,
+   "path": "M361,405 V456"
+  },
+  {
+   "from": "gichin",
+   "to": "gigo",
+   "twoWay": false,
+   "path": "M672,398 V576"
+  },
+  {
+   "from": "mitose",
+   "to": "kosho",
+   "twoWay": false,
+   "path": "M215,505 L311,571"
+  },
+  {
+   "from": "motobu",
+   "to": "mitose",
+   "twoWay": false,
+   "path": "M359,514 V570"
+  },
+  {
+   "from": "motobu",
+   "to": "tung",
+   "twoWay": false,
+   "path": "M412,513 C500,558 570,590 610,636 C665,705 652,800 672,904"
+  },
+  {
+   "from": "mitose",
+   "to": "yama",
+   "twoWay": false,
+   "path": "M293,601 L236,542"
+  },
+  {
+   "from": "mitose",
+   "to": "keawe",
+   "twoWay": false,
+   "path": "M293,601 L236,572"
+  },
+  {
+   "from": "mitose",
+   "to": "young",
+   "twoWay": false,
+   "path": "M293,601 L236,602"
+  },
+  {
+   "from": "mitose",
+   "to": "naka",
+   "twoWay": false,
+   "path": "M293,601 L236,632"
+  },
+  {
+   "from": "mitose",
+   "to": "low",
+   "twoWay": false,
+   "path": "M293,601 L236,662"
+  },
+  {
+   "from": "mitose",
+   "to": "chow",
+   "twoWay": false,
+   "path": "M357,630 V686"
+  },
+  {
+   "from": "gigo",
+   "to": "taikyoku",
+   "twoWay": false,
+   "path": "M603,545 L646,576"
+  },
+  {
+   "from": "gigo",
+   "to": "shotokan",
+   "twoWay": false,
+   "path": "M737,525 L699,575"
+  },
+  {
+   "from": "aragaki",
+   "to": "lohanquan",
+   "twoWay": false,
+   "path": "M945,292 V336"
+  },
+  {
+   "from": "ruruko",
+   "to": "crane",
+   "twoWay": false,
+   "path": "M1149,293 V333"
+  },
+  {
+   "from": "aragaki",
+   "to": "higashionna",
+   "twoWay": false,
+   "path": "M946,397 V452"
+  },
+  {
+   "from": "ruruko",
+   "to": "higashionna",
+   "twoWay": false,
+   "path": "M1097,393 L1002,453"
+  },
+  {
+   "from": "higashionna",
+   "to": "nahate",
+   "twoWay": false,
+   "path": "M1086,481 H1015"
+  },
+  {
+   "from": "higashionna",
+   "to": "miyagi",
+   "twoWay": false,
+   "path": "M949,512 V567"
+  },
+  {
+   "from": "miyagi",
+   "to": "goju",
+   "twoWay": false,
+   "path": "M1089,597 H1018"
+  },
+  {
+   "from": "miyagi",
+   "to": "yagi",
+   "twoWay": false,
+   "path": "M952,629 V686"
+  },
+  {
+   "from": "miyagi",
+   "to": "morio",
+   "twoWay": false,
+   "path": "M1005,628 L1105,683"
+  },
+  {
+   "from": "yagi",
+   "to": "mirakian",
+   "twoWay": false,
+   "path": "M954,746 V803"
+  },
+  {
+   "from": "parker",
+   "to": "american",
+   "twoWay": false,
+   "path": "M144,762 V806"
+  },
+  {
+   "from": "chow",
+   "to": "parker",
+   "twoWay": true,
+   "path": "M313,745 L206,806"
+  },
+  {
+   "from": "chow",
+   "to": "emperado",
+   "twoWay": false,
+   "path": "M357,746 V805"
+  },
+  {
+   "from": "emperado",
+   "to": "kajukenpo",
+   "twoWay": false,
+   "path": "M478,794 L425,808"
+  },
+  {
+   "from": "chow",
+   "to": "cerio",
+   "twoWay": false,
+   "path": "M335,746 C290,810 182,880 177,945 C185,1030 275,1100 325,1166"
+  },
+  {
+   "from": "emperado",
+   "to": "gascon",
+   "twoWay": false,
+   "path": "M356,862 V919"
+  },
+  {
+   "from": "gascon",
+   "to": "karazenpo",
+   "twoWay": false,
+   "path": "M509,912 L424,928"
+  },
+  {
+   "from": "parker",
+   "to": "speakman",
+   "twoWay": false,
+   "path": "M141,862 L135,1044"
+  },
+  {
+   "from": "parker",
+   "to": "cerio",
+   "twoWay": false,
+   "path": "M152,862 C170,1010 250,1090 318,1166"
+  },
+  {
+   "from": "speakman",
+   "to": "kenpo5",
+   "twoWay": false,
+   "path": "M134,1107 L132,1156"
+  },
+  {
+   "from": "gascon",
+   "to": "pesare",
+   "twoWay": false,
+   "path": "M353,983 V1042"
+  },
+  {
+   "from": "pesare",
+   "to": "cerio",
+   "twoWay": false,
+   "path": "M350,1105 V1165"
+  },
+  {
+   "from": "mirakian",
+   "to": "garron",
+   "twoWay": false,
+   "path": "M933,862 L766,1109 C757,1118 752,1122 750,1127 C742,1122 736,1128 738,1136 L713,1161"
+  },
+  {
+   "from": "tung",
+   "to": "trias",
+   "twoWay": false,
+   "path": "M678,969 V1038"
+  },
+  {
+   "from": "trias",
+   "to": "garron",
+   "twoWay": false,
+   "path": "M679,1101 V1160"
+  },
+  {
+   "from": "garron",
+   "to": "bukedo",
+   "twoWay": false,
+   "path": "M556,1102 L636,1161"
+  },
+  {
+   "from": "trias",
+   "to": "thomas",
+   "twoWay": false,
+   "path": "M704,1101 L790,1146 C828,1172 826,1230 818,1280 C790,1420 730,1570 693,1665"
+  },
+  {
+   "from": "okuyama",
+   "to": "garron",
+   "twoWay": false,
+   "path": "M899,1152 L821,1189 C816,1183 806,1184 804,1193 L748,1194"
+  },
+  {
+   "from": "takeda",
+   "to": "ueshiba",
+   "twoWay": false,
+   "path": "M1030,1000 H1112"
+  },
+  {
+   "from": "takeda",
+   "to": "okuyama",
+   "twoWay": false,
+   "path": "M962,1030 V1090"
+  },
+  {
+   "from": "okuyama",
+   "to": "saito",
+   "twoWay": false,
+   "path": "M965,1154 V1213"
+  },
+  {
+   "from": "okuyama",
+   "to": "hakkojj",
+   "twoWay": false,
+   "path": "M1117,1121 H1036"
+  },
+  {
+   "from": "saito",
+   "to": "menkyo-saito",
+   "twoWay": false,
+   "path": "M1124,1244 H1040"
+  },
+  {
+   "from": "saito",
+   "to": "hakkoryo",
+   "twoWay": false,
+   "path": "M1128,1350 L1024,1280"
+  },
+  {
+   "from": "saito",
+   "to": "dsr",
+   "twoWay": false,
+   "path": "M971,1277 V1336"
+  },
+  {
+   "from": "dsr",
+   "to": "yoshitsune",
+   "twoWay": false,
+   "path": "M1128,1470 L1025,1406"
+  },
+  {
+   "from": "dsr",
+   "to": "djr",
+   "twoWay": false,
+   "path": "M974,1405 V1468"
+  },
+  {
+   "from": "djr",
+   "to": "garron",
+   "twoWay": false,
+   "path": "M943,1470 L822,1345 C826,1335 816,1328 806,1328 L711,1226"
+  },
+  {
+   "from": "garron",
+   "to": "menkyo-garron",
+   "twoWay": false,
+   "path": "M674,1352 L678,1227"
+  },
+  {
+   "from": "garron",
+   "to": "cerio",
+   "twoWay": false,
+   "path": "M612,1194 H419"
+  },
+  {
+   "from": "cerio",
+   "to": "villari",
+   "twoWay": false,
+   "path": "M347,1227 V1286"
+  },
+  {
+   "from": "villari",
+   "to": "shaolin",
+   "twoWay": false,
+   "path": "M201,1318 H277"
+  },
+  {
+   "from": "villari",
+   "to": "materra",
+   "twoWay": false,
+   "path": "M347,1350 V1412"
+  },
+  {
+   "from": "materra",
+   "to": "taylor",
+   "twoWay": false,
+   "path": "M345,1478 V1541"
+  },
+  {
+   "from": "materra",
+   "to": "cervizzi",
+   "twoWay": false,
+   "path": "M318,1481 C270,1520 248,1550 248,1578 C250,1610 290,1645 320,1666"
+  },
+  {
+   "from": "taylor",
+   "to": "cervizzi",
+   "twoWay": false,
+   "path": "M346,1606 V1666"
+  },
+  {
+   "from": "garron",
+   "to": "cervizzi",
+   "twoWay": false,
+   "path": "M656,1225 C600,1310 560,1380 535,1450 C500,1530 430,1590 373,1666"
+  },
+  {
+   "from": "cervizzi",
+   "to": "thomas",
+   "twoWay": true,
+   "path": "M419,1700 H610"
+  }
+ ]
+}

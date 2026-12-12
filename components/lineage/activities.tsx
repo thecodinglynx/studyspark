@@ -176,7 +176,6 @@ export function Explore({ chart }: { chart: LineageChartData }) {
         chart={chart}
         tones={tones}
         highlighted={node ? highlighted : undefined}
-        showNotes
         onSelect={(entry) => setSelected(entry.id)}
       />
     </div>

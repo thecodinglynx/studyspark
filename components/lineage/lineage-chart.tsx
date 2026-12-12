@@ -35,7 +35,6 @@ interface LineageChartProps {
   labels?: Record<string, string>;
   // Lines to draw bold, as "from>to". When given, the other lines are faded.
   highlighted?: ReadonlySet<string>;
-  showNotes?: boolean;
   // Which nodes can be tapped.
   clickable?: (node: LineageNode) => boolean;
   onSelect?: (node: LineageNode) => void;
@@ -46,7 +45,6 @@ export function LineageChart({
   tones = {},
   labels = {},
   highlighted,
-  showNotes = false,
   clickable,
   onSelect,
 }: LineageChartProps) {
@@ -178,23 +176,6 @@ export function LineageChart({
               </g>
             );
           })}
-
-          {showNotes &&
-            chart.notes.map((note, index) => (
-              <text
-                key={index}
-                fontSize={18}
-                fontStyle="italic"
-                fill="#1d4ed8"
-                textAnchor={note.anchor}
-              >
-                {note.lines.map((line, lineIndex) => (
-                  <tspan key={lineIndex} x={note.x} y={note.y + lineIndex * 21}>
-                    {line}
-                  </tspan>
-                ))}
-              </text>
-            ))}
         </svg>
       </div>
     </div>

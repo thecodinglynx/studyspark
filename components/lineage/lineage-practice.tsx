@@ -28,13 +28,11 @@ type Tab = (typeof TABS)[number]["id"];
 const subscribeNever = () => () => {};
 
 interface LineagePracticeProps {
-  subjectId: string;
   chart: LineageChartData;
   initialStats: LineageStats;
 }
 
 export function LineagePractice({
-  subjectId,
   chart,
   initialStats,
 }: LineagePracticeProps) {
@@ -61,7 +59,7 @@ export function LineagePractice({
       };
     });
 
-    fetch(`/api/subjects/${subjectId}/lineage/progress`, {
+    fetch("/api/lineage/progress", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ key, correct }),

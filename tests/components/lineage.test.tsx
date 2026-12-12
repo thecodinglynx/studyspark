@@ -1,15 +1,14 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
-import { LineagePanel } from "@/components/lineage/lineage-panel";
 import { LineagePractice } from "@/components/lineage/lineage-practice";
-import { fetchCall, jsonResponse, mockFetch, router } from "../helpers/browser";
+import { fetchCall, jsonResponse, mockFetch } from "../helpers/browser";
 import { testChart } from "../helpers/lineage";
 
 const setup = () => {
   const fetchMock = mockFetch();
   const user = userEvent.setup();
-  render(<LineagePractice subjectId="s1" chart={testChart()} initialStats={{}} />);
+  render(<LineagePractice chart={testChart()} initialStats={{}} />);
   return { fetchMock, user };
 };
 
@@ -33,7 +32,6 @@ describe("LineagePractice", () => {
     await user.click(button("Fill the chart"));
     await user.click(button("All 5"));
     expect(screen.queryByText("Ana Ray")).not.toBeInTheDocument();
-    expect(screen.queryByText("A side note")).not.toBeInTheDocument();
 
     await user.type(screen.getByLabelText("Name"), "ana ray{Enter}");
 
@@ -41,7 +39,7 @@ describe("LineagePractice", () => {
     expect(screen.getByText("Ana Ray")).toBeInTheDocument();
     expect(screen.getByText("1 of 12 facts known")).toBeInTheDocument();
     expect(fetchCall(fetchMock)).toEqual({
-      url: "/api/subjects/s1/lineage/progress",
+      url: "/api/lineage/progress",
       method: "POST",
       body: { key: "person:ana", correct: true },
     });
@@ -74,41 +72,11 @@ describe("LineagePractice", () => {
   it("says when an answer could not be saved", async () => {
     const user = userEvent.setup();
     mockFetch(jsonResponse({}, 500));
-    render(<LineagePractice subjectId="s1" chart={testChart()} initialStats={{}} />);
+    render(<LineagePractice chart={testChart()} initialStats={{}} />);
 
     await user.click(button("Style origins"));
     await user.click(button("I don't know"));
 
     expect(await screen.findByRole("alert")).toHaveTextContent("could not be saved");
-  });
-});
-
-describe("LineagePanel", () => {
-  it("uploads the chosen file and reloads", async () => {
-    const fetchMock = mockFetch();
-    const user = userEvent.setup();
-    render(<LineagePanel subjectId="s1" hasChart={false} canEdit />);
-
-    await user.upload(
-      screen.getByLabelText("Add a chart file"),
-      new File(['{"a":1}'], "chart.json", { type: "application/json" })
-    );
-
-    expect(fetchCall(fetchMock)).toEqual({
-      url: "/api/subjects/s1/lineage",
-      method: "PUT",
-      body: { a: 1 },
-    });
-    expect(router.refresh).toHaveBeenCalled();
-  });
-
-  it("only offers practice to someone who cannot edit", () => {
-    render(<LineagePanel subjectId="s1" hasChart canEdit={false} />);
-
-    expect(screen.getByRole("link", { name: "Practice lineage" })).toHaveAttribute(
-      "href",
-      "/subjects/s1/lineage"
-    );
-    expect(screen.queryByLabelText("Replace the chart file")).not.toBeInTheDocument();
   });
 });

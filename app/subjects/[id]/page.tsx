@@ -11,7 +11,6 @@ import { SubjectStudy } from "@/components/subjects/subject-study";
 import { ChecklistStudy } from "@/components/subjects/checklist-study";
 import { ChecklistEditor } from "@/components/subjects/checklist-editor";
 import { CardEditor } from "@/components/subjects/card-editor";
-import { LineagePanel } from "@/components/lineage/lineage-panel";
 import { DeleteSubject } from "@/components/subjects/delete-subject";
 import { ShareWithGroup } from "@/components/subjects/share-with-group";
 import { ShareManager } from "@/components/subjects/share-manager";
@@ -74,7 +73,6 @@ interface SubjectDetail {
   shares: SubjectShareDetail[];
   groupShares: Array<{ groupId: string; role: ShareRole }>;
   sessions: SubjectSessionSummary[];
-  lineageChart: { subjectId: string } | null;
 }
 
 interface SubjectPageProps {
@@ -138,7 +136,6 @@ export default async function SubjectPage(props: SubjectPageProps) {
       orderBy: { createdAt: "asc" },
     },
     groupShares: { select: { groupId: true, role: true } },
-    lineageChart: { select: { subjectId: true } },
     sessions: {
       where: { userId: session.user.id },
       orderBy: { studiedAt: "desc" },
@@ -444,15 +441,6 @@ export default async function SubjectPage(props: SubjectPageProps) {
             )}
           </Panel>
           <Panel className="h-fit bg-slate-900/70 p-6">
-            {(subject.lineageChart || canEditCards) && (
-              <div className="mb-8 border-b border-white/5 pb-8">
-                <LineagePanel
-                  subjectId={subject.id}
-                  hasChart={Boolean(subject.lineageChart)}
-                  canEdit={canEditCards}
-                />
-              </div>
-            )}
             {isAdmin && (
               <ShareManager
                 subjectId={subject.id}

@@ -35,5 +35,4 @@ export const testChart = () =>
       { from: "ana", to: "river", path: "M100,20 H200" },
       { from: "dee", to: "master", path: "M100,280 L200,340" },
     ],
-    notes: [{ lines: ["A side note"], x: 300, y: 100 }],
   });

@@ -52,8 +52,6 @@ model Subject {
   shares           SubjectShare[]
   inviteCodes      InviteCodeSubject[]
   groupShares      GroupSubject[]
-  lineageChart     LineageChart?
-  lineageProgress  LineageProgress[]
 }
 
 model Card {
@@ -228,28 +226,16 @@ model GroupSubject {
   @@index([subjectId])
 }
 
-/// A teacher-to-student chart attached to a subject. The content is validated
-/// by lib/lineage.ts before it is stored.
-model LineageChart {
-  subjectId String   @id
-  data      Json
-  updatedAt DateTime @updatedAt
-  subject   Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
-}
-
-/// How often a user got one fact of a chart right or wrong.
+/// How often a user got one fact of the lineage chart right or wrong.
 model LineageProgress {
   userId         String
-  subjectId      String
   itemKey        String
   correctCount   Int      @default(0)
   incorrectCount Int      @default(0)
   lastStudiedAt  DateTime @default(now())
   user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
-  subject        Subject  @relation(fields: [subjectId], references: [id], onDelete: Cascade)
 
-  @@id([userId, subjectId, itemKey])
-  @@index([subjectId])
+  @@id([userId, itemKey])
 }
 
 enum UserRole {
