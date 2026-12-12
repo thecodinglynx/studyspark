@@ -179,7 +179,7 @@ export function Explore({
         aria-live="polite"
         // Pinned to the bottom of a phone screen, so the name and picture stay
         // in sight wherever in the chart you tap. In place on wider screens.
-        className={`border-white/5 p-4 text-sm text-slate-200 sm:static sm:max-h-none sm:rounded-2xl sm:border sm:bg-white/5 sm:shadow-none ${
+        className={`border-white/5 p-3 text-sm text-slate-200 sm:static sm:max-h-none sm:rounded-2xl sm:border sm:bg-white/5 sm:shadow-none ${
           node
             ? "fixed inset-x-0 bottom-0 z-30 max-h-[50vh] overflow-y-auto rounded-t-2xl border-t bg-slate-900 shadow-2xl shadow-black"
             : "rounded-2xl border bg-white/5"

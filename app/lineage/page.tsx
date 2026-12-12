@@ -29,8 +29,8 @@ export default async function LineagePage() {
   return (
     <main className="min-h-screen">
       <TopNav />
-      <section className="mx-auto flex max-w-6xl flex-col gap-6 px-4 pb-24 pt-12">
-        <h1 className="text-3xl font-semibold text-white">Kenpo lineage</h1>
+      <section className="mx-auto flex max-w-6xl flex-col gap-3 px-4 pb-24 pt-4">
+        <h1 className="text-lg font-semibold text-white">Kenpo lineage</h1>
         <LineagePractice
           chart={kenpoChart}
           references={kenpoReferences}

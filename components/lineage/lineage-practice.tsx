@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useSyncExternalStore } from "react";
-import { Button } from "@/components/ui/button";
 import {
   Explore,
   FillChart,
@@ -10,7 +9,6 @@ import {
 } from "@/components/lineage/activities";
 import type { AnswerMode } from "@/components/lineage/answer-form";
 import {
-  itemKeys,
   type LineageChartData,
   type LineageReferences,
   type LineageStats,
@@ -71,38 +69,26 @@ export function LineagePractice({
       .catch(() => setSaveFailed(true));
   };
 
-  // A fact counts as known once it has been right more often than wrong.
-  const keys = [...itemKeys(chart)];
-  const known = keys.filter(
-    (key) => (stats[key]?.correct ?? 0) > (stats[key]?.incorrect ?? 0)
-  ).length;
-
   const props = { chart, stats, mode, record };
 
   return (
-    <div className="flex flex-col gap-4">
-      <div>
-        <p className="text-sm text-slate-300">
-          {known} of {keys.length} facts known
-        </p>
-        <progress
-          aria-label="Facts known"
-          value={known}
-          max={keys.length}
-          className="h-2 w-full"
-        />
-      </div>
-
-      <div className="flex flex-wrap gap-2">
+    <div className="flex flex-col gap-3">
+      {/* One compact row, so the chart starts near the top of a phone. */}
+      <div className="flex rounded-full border border-slate-800 bg-slate-900 p-1 sm:self-start">
         {TABS.map((entry) => (
-          <Button
+          <button
             key={entry.id}
-            variant={tab === entry.id ? "primary" : "secondary"}
+            type="button"
             aria-pressed={tab === entry.id}
             onClick={() => setTab(entry.id)}
+            className={`flex-1 whitespace-nowrap rounded-full px-2 py-1.5 text-xs font-medium sm:px-4 sm:text-sm ${
+              tab === entry.id
+                ? "bg-blue-500 text-white"
+                : "text-slate-300 hover:bg-slate-800"
+            }`}
           >
             {entry.label}
-          </Button>
+          </button>
         ))}
       </div>
 
@@ -115,7 +101,7 @@ export function LineagePractice({
               setMode(event.target.checked ? "pick" : "type")
             }
           />
-          Show names to pick from (easier than the written exam)
+          Pick from names (easier than the exam)
         </label>
       )}
 

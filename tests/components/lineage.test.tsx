@@ -72,7 +72,6 @@ describe("LineagePractice", () => {
 
     expect(screen.getByText("1 of 5 answered, 1 correct")).toBeInTheDocument();
     expect(screen.getByText("Ana Ray")).toBeInTheDocument();
-    expect(screen.getByText("1 of 12 facts known")).toBeInTheDocument();
     expect(fetchCall(fetchMock)).toEqual({
       url: "/api/lineage/progress",
       method: "POST",
