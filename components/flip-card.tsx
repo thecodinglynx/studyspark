@@ -31,7 +31,7 @@ export function FlipCard({ front, back, className }: FlipCardProps) {
       >
         <div
           className={twMerge(
-            "absolute inset-0 flex h-full w-full items-center justify-center break-words bg-gradient-to-br from-blue-500/40 to-purple-500/40 px-4 py-6 text-center text-base font-semibold leading-relaxed text-slate-100 shadow-xl shadow-blue-500/20 [transform:rotateY(0deg)] transition-opacity duration-200 sm:px-6 sm:text-lg",
+            "absolute inset-0 flex h-full w-full items-center justify-center whitespace-pre-line break-words bg-gradient-to-br from-blue-500/40 to-purple-500/40 px-4 py-6 text-center text-base font-semibold leading-relaxed text-slate-100 shadow-xl shadow-blue-500/20 [transform:rotateY(0deg)] transition-opacity duration-200 sm:px-6 sm:text-lg",
             flipped
               ? "pointer-events-none opacity-0"
               : "pointer-events-auto opacity-100"
@@ -41,7 +41,7 @@ export function FlipCard({ front, back, className }: FlipCardProps) {
         </div>
         <div
           className={twMerge(
-            "absolute inset-0 flex h-full w-full items-center justify-center break-words bg-gradient-to-br from-emerald-500/40 to-cyan-500/40 px-4 py-6 text-center text-base font-semibold leading-relaxed text-slate-100 shadow-xl shadow-emerald-500/20 [transform:rotateY(180deg)] transition-opacity duration-200 sm:px-6 sm:text-lg",
+            "absolute inset-0 flex h-full w-full items-center justify-center whitespace-pre-line break-words bg-gradient-to-br from-emerald-500/40 to-cyan-500/40 px-4 py-6 text-center text-base font-semibold leading-relaxed text-slate-100 shadow-xl shadow-emerald-500/20 [transform:rotateY(180deg)] transition-opacity duration-200 sm:px-6 sm:text-lg",
             flipped
               ? "pointer-events-auto opacity-100"
               : "pointer-events-none opacity-0"
