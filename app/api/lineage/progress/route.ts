@@ -4,6 +4,7 @@ import { prisma } from "@/lib/prisma";
 import { getCurrentSession } from "@/lib/auth";
 import { kenpoChart } from "@/lib/kenpo-chart";
 import { itemKeys } from "@/lib/lineage";
+import { userMayUseLineage } from "@/lib/lineage-access.server";
 
 const keys = itemKeys(kenpoChart);
 
@@ -19,6 +20,9 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
   const userId = session.user.id;
+  if (!(await userMayUseLineage(userId))) {
+    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+  }
 
   const parsed = bodySchema.safeParse(await request.json().catch(() => null));
   if (!parsed.success) {

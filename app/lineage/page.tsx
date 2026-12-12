@@ -1,5 +1,6 @@
 import { redirect } from "next/navigation";
 import { getCurrentSession } from "@/lib/auth";
+import { userMayUseLineage } from "@/lib/lineage-access.server";
 import { prisma } from "@/lib/prisma";
 import { TopNav } from "@/components/top-nav";
 import { LineagePractice } from "@/components/lineage/lineage-practice";
@@ -10,6 +11,9 @@ export default async function LineagePage() {
   const session = await getCurrentSession();
   if (!session?.user?.id) {
     redirect("/login");
+  }
+  if (!(await userMayUseLineage(session.user.id))) {
+    redirect("/dashboard");
   }
 
   const rows = await prisma.lineageProgress.findMany({

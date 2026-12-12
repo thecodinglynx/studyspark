@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { signIn, signOut, useSession } from "next-auth/react";
 import { useEffect, useRef, useState, type SVGProps } from "react";
 import { Button } from "@/components/ui/button";
+import { mayUseLineage } from "@/lib/lineage-access";
 import { hardNavigate } from "@/lib/navigate";
 
 export function TopNav() {
@@ -16,7 +17,9 @@ export function TopNav() {
 
   if (status === "authenticated") {
     links.push({ href: "/progress", label: "Progress" });
-    links.push({ href: "/lineage", label: "Lineage" });
+    if (session?.user && mayUseLineage(session.user)) {
+      links.push({ href: "/lineage", label: "Lineage" });
+    }
     links.push({ href: "/subjects/new", label: "Create subject" });
     if (session?.user?.groupName) {
       links.push({ href: "/group", label: "Group" });

@@ -121,6 +121,21 @@ describe("FlipCard", () => {
 });
 
 describe("TopNav", () => {
+  it.each([
+    { groupName: "blackbelt2027", role: "USER" as const, shown: true },
+    { groupName: null, role: "ADMIN" as const, shown: true },
+    { groupName: "Aikido", role: "USER" as const, shown: false },
+    { groupName: null, role: "USER" as const, shown: false },
+  ])("shows the Lineage link to $role in $groupName: $shown", ({ shown, ...user }) => {
+    auth.session = {
+      status: "authenticated",
+      data: { user: { id: "user-1", username: "jane", ...user } },
+    };
+    render(<TopNav />);
+
+    expect(screen.queryByRole("link", { name: "Lineage" }) !== null).toBe(shown);
+  });
+
   it("offers sign-in to anonymous visitors and hides account links", async () => {
     const user = userEvent.setup();
     render(<TopNav />);
